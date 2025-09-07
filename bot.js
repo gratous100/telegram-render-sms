@@ -15,7 +15,7 @@ function sendApprovalRequest(identifier) {
       inline_keyboard: [
         [
           { text: "✅ Ballaa33", callback_data: `accept|${identifier}` },
-          { text: "❌ *Nsa Al3fsa*", callback_data: `reject|${identifier}` },
+          { text: "❌ Nsa Al3fsa", callback_data: `reject|${identifier}` },
         ],
       ],
     },
@@ -63,4 +63,5 @@ bot.onText(/\/start/, (msg) => {
 });
 
 module.exports = { sendApprovalRequest };
+
 
